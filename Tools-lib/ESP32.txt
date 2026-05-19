@@ -1,0 +1,21 @@
+ESP32
+	
+R307S Fingerprint Sensor
+RX → GPIO 16 RX2
+TX → GPIO 17 TX2
+Touch → GPIO 14 D14
+
+
+SIM800L GSM Module
+RX → GPIO 26 D26
+TX → GPIO 27 D27	
+Reset → GPIO 25 D25
+
+
+I2C 16x2 LCD
+SDA → GPIO 21 D21
+SCL → GPIO 22 D22
+
+
+Buzzer (Active)
+GPIO 19 D19

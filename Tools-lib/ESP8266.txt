@@ -1,0 +1,23 @@
+ESP8266
+D0	  GPIO16!
+D1	  GPIO05   SDA
+D2    	  GPIO04   SCL
+D3	  GPIO00!
+D4	  GPIO02!   
+D5	  GPIO14
+D6	  GPIO12
+D7	  GPIO13
+D8	  GPIO15!  Buzzer (+)
+D9/RX	  GPIO03!
+D10/TX	  GPIO01!
+D11/SD2	  GPIO09!
+D12/SD3	  GPIO10!
+
+GPIO0: It oscillates and stabilizes HIGH after ~100ms. Boot Failure if pulled LOW
+GPIO1: LOW for ~50ms, then HIGH, Boot Failure if Pulled LOW.
+GPIO2: It oscillates and stabilize HIGH after ~100ms, Boot Failure if Pulled LOW.
+GPIO3: LOW for ~50ms, then HIGH.
+GPIO9: Pin is HIGH at Boot.
+GPIO10: Pin is HIGH at Boot.
+GPIO15: LOW, Boot failure if Pulled HIGH
+GPIO16: HIGH during Boot and Falls to ~1Volt. 
